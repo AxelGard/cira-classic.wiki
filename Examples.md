@@ -5,9 +5,9 @@
 * [Cira init](https://axelgard.github.io/blog/cira/2020/08/18/cira-init.html)
 
 ### Installation
-You can install by [pip](https://pypi.org/project/cira/)
+You can install by [pip](https://pypi.org/project/cira-classic/)
 ```bash
-pip install cira
+pip install cira-classic
 ```
 
 ### Usage
@@ -23,7 +23,7 @@ You need to keep your api key in a **json file**. Cira needs the **path** to the
 ```
 then you can start using the lib
 ```python
-import cira
+import cira_classic as cira
 cira.KEY_FILE = "../mypath/key.json"
 cira.buy(1, "TSLA")
 print(cira.get_postion())
