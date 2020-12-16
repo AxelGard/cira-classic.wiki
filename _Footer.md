@@ -1,2 +1,2 @@
-Get cira with [pip](https://pypi.org/project/cira/)
+Get cira with [pip](https://pypi.org/project/cira-classic/)
 
