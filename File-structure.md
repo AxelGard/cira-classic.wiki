@@ -1,6 +1,6 @@
 ```bash
-cira
-├── cira
+cira-classic
+├── cira-classic
 │   ├── __init__.py # main def 
 │   └── logging.py # functions for logging actions 
 ├── LICENSE.txt
